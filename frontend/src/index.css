@@ -1,0 +1,37 @@
+@import url("https://fonts.googleapis.com/css2?family=Manufacturing+Consent&family=Outfit:wght@100..900&display=swap");
+@import "tailwindcss";
+
+* {
+  font-family: "Outfit", sans-serif;
+}
+:root {
+  --grid-auto: repeat(auto-fill, minmax(200px, 1fr));
+}
+@theme {
+  --color-primary: #5f6fff;
+  /* --grid-template-cols-auto: repeat(auto-fit, minmax(200px, 1fr)); */
+}
+@utility no-scrollbar {
+  @apply [scrollbar-width:none] [&::-webkit-scrollbar]:hidden;
+}
+nav li {
+  text-transform: uppercase;
+}
+
+.active hr {
+  @apply block;
+}
+
+::-webkit-scrollbar-button {
+  @apply hidden;
+}
+
+body {
+  /* overflow-x: hidden; */
+}
+
+@media (max-width: 740px) {
+  .active p {
+    @apply text-white bg-primary;
+  }
+}
